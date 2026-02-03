@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm [Your Name]
+# 👋 Hi there, I'm [Alish]
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00BFFF&height=200&section=header&text=Full%20Stack%20Aspirant&fontSize=50" />
@@ -8,7 +8,7 @@
 
 I am a passionate student developer currently learning **Web Development** at **KIST College**. I love turning ideas into reality through code.
 
-- 🌱 I’m currently learning **HTML, CSS, and JavaScript**
+- 🌱 I’m currently learning **HTML, CSS, JavaScript, python and c-program**
 - 👯 I’m looking to collaborate on **Open Source Projects**
 - 💬 Ask me about **Anything! I'm happy to help**
 - ⚡ Fun fact: **I love debugging until midnight!**e
